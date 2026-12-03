@@ -1,0 +1,10 @@
+streamlit>=1.40,<2
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+folium>=0.17,<1
+branca>=0.8,<1
+matplotlib>=3.8,<4
+requests>=2.32,<3
+ipython>=8,<10
+psycopg[binary]>=3.2,<4
